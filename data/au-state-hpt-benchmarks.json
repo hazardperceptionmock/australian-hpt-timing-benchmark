@@ -1,0 +1,11 @@
+{
+  "updatedAt": "2026-12-29",
+  "source": "https://hazardperceptionmock.com/",
+  "states": [
+    { "code": "NSW", "authority": "Service NSW", "clips": 15, "warmups": 2, "feeAud": 58, "validityMonths": 15, "practiceUrl": "https://hazardperceptionmock.com/au/nsw-hpt-practice" },
+    { "code": "VIC", "authority": "VicRoads", "clips": 25, "passPercent": 54, "minPassClips": 14, "firstOnlineFree": true, "validityMonths": 12, "practiceUrl": "https://hazardperceptionmock.com/au/vic-hpt-practice" },
+    { "code": "QLD", "authority": "Queensland TMR", "clips": 25, "passPercent": 52, "minPassClips": 13, "enrolmentFeeAud": 42.7, "unlimitedRetriesMonths": 12, "practiceUrl": "https://hazardperceptionmock.com/au/qld-hpt-practice" },
+    { "code": "WA", "authority": "Transport WA (DoT)", "clips": 15, "safeNoActionCore": true, "validityYears": 5, "practiceUrl": "https://hazardperceptionmock.com/au/wa-hpt-practice" },
+    { "code": "SA", "authority": "mySAGOV", "clips": 25, "passPercent": 52, "minPassClips": 13, "onlineSubFeeAud": 37, "unlimitedRetriesMonths": 12, "practiceUrl": "https://hazardperceptionmock.com/au/sa-hpt-practice" }
+  ]
+}
